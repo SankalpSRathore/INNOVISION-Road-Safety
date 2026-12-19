@@ -1,0 +1,57 @@
+.trusted label {
+  display: block;
+  margin: 12px 0;
+}
+.trusted input[type="tel"] {
+  min-width: 235px;
+}
+.alarmShade {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #122133a8;
+  backdrop-filter: blur(6px);
+  z-index: 9999;
+}
+.panelAlert {
+  width: min(640px, 92vw);
+  border-radius: 25px;
+  text-align: center;
+  background: linear-gradient(140deg, #c72238, #90132b);
+  color: white;
+  padding: 34px;
+  box-shadow: 0 22px 70px #26061250;
+  max-height: 94vh;
+  overflow: auto;
+}
+.panelAlert.fine {
+  background: linear-gradient(130deg, #047652, #005344);
+}
+.panelAlert .alarmTag {
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+.panelAlert h1 {
+  font-size: clamp(32px, 4.4vw, 62px);
+  letter-spacing: -1.5px;
+  margin: 10px auto;
+  line-height: 1.1;
+}
+.panelAlert strong {
+  font-size: 60px;
+  justify-content: center;
+}
+.panelAlert p {
+  font-size: 18px;
+  color: white;
+  margin: 16px auto;
+}
+.panelAlert button {
+  margin: 22px auto 0;
+  background: white;
+  border: 0;
+  color: #122737;
+}
